@@ -3,7 +3,7 @@
 **Candidate Name:** [Akshita Shrivastava]
 **Institution & Roll Identifier:** [Vellore Institute Of technology,Chennai | 23BRS1134]
 **GitHub Repository Link:** [https://github.com/akshita0509/yubi]
-**Target Commit Hash:** [FILL]
+**Target Commit Hash:** [23a3bd73ff490a5a0da28f9411616613d9d52c71]
 
 ## 1. Problem Definition
 A deterministic, high-throughput engine turning a term sheet plus a yield or clean price into: cash flows, accrued/clean/dirty price, YTM, risk (duration, convexity, DV01) and price elasticity of demand. Hard parts: term-sheet conventions (seven day-counts, business-day rolls, end-of-month, stubs), exact reproducibility, batch throughput.
