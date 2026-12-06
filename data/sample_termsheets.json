@@ -1,0 +1,11 @@
+[
+  {"id": "B1", "face": 100, "coupon": 0.06, "frequency": 2, "issue": "2024-01-15",
+   "maturity": "2029-01-15", "day_count": "30/360US", "bdc": "ModifiedFollowing",
+   "eom": false, "settlement": "2026-12-05", "yield": 0.065},
+  {"id": "B2", "face": 100, "coupon": 0.0, "frequency": 1, "issue": "2025-03-31",
+   "maturity": "2030-03-31", "day_count": "ACT/365F", "bdc": "Following",
+   "eom": true, "settlement": "2026-12-05", "yield": 0.07},
+  {"id": "B3", "face": 100, "coupon": 0.0825, "frequency": 4, "issue": "2023-02-28",
+   "maturity": "2028-02-29", "day_count": "ACT/ACT_ICMA", "bdc": "Preceding",
+   "eom": true, "settlement": "2026-12-05", "yield": 0.08}
+]
